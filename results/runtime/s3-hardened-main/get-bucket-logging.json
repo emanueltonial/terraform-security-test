@@ -1,0 +1,6 @@
+{
+    "LoggingEnabled": {
+        "TargetBucket": "test-s3-hardened-logs-6bb9ed2e2e41c0fdccd69e889c",
+        "TargetPrefix": "main/"
+    }
+}

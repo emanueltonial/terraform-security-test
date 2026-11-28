@@ -1,0 +1,9 @@
+{
+    "ETag": "\"addfd242f42cbad05093f67976321917\"",
+    "ChecksumCRC64NVME": "cHlj5wzgVzo=",
+    "ChecksumType": "FULL_OBJECT",
+    "ServerSideEncryption": "aws:kms",
+    "VersionId": "VBrYeNW01Sltf9nT4IbamPKchQXlj1..",
+    "SSEKMSKeyId": "arn:aws:kms:us-east-1:<ACCOUNT_ID>:key/574f088b-7c01-4f06-992b-608ac06043d4",
+    "BucketKeyEnabled": true
+}

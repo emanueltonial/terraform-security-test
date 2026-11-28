@@ -1,0 +1,2 @@
+
+aws: [ERROR]: An error occurred (ReplicationConfigurationNotFoundError) when calling the GetBucketReplication operation: The replication configuration was not found

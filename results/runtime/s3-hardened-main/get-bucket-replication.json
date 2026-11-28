@@ -1,0 +1,28 @@
+{
+    "ReplicationConfiguration": {
+        "Role": "arn:aws:iam::<ACCOUNT_ID>:role/test-s3-replication-17328850e51a6f25597cb7a05a",
+        "Rules": [
+            {
+                "ID": "main-to-us-west-2",
+                "Priority": 0,
+                "Filter": {},
+                "Status": "Enabled",
+                "SourceSelectionCriteria": {
+                    "SseKmsEncryptedObjects": {
+                        "Status": "Enabled"
+                    }
+                },
+                "Destination": {
+                    "Bucket": "arn:aws:s3:::test-s3-hardened-replica-1078266b3bd4cde2f9ec06cdbb",
+                    "StorageClass": "STANDARD",
+                    "EncryptionConfiguration": {
+                        "ReplicaKmsKeyID": "arn:aws:kms:us-west-2:<ACCOUNT_ID>:key/307002f4-f438-4b70-9367-f82a33632b52"
+                    }
+                },
+                "DeleteMarkerReplication": {
+                    "Status": "Enabled"
+                }
+            }
+        ]
+    }
+}

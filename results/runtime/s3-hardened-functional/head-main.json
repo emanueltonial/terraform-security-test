@@ -1,0 +1,15 @@
+{
+    "AcceptRanges": "bytes",
+    "LastModified": "2026-11-28T22:08:02+00:00",
+    "ContentLength": 20,
+    "ETag": "\"addfd242f42cbad05093f67976321917\"",
+    "VersionId": "VBrYeNW01Sltf9nT4IbamPKchQXlj1..",
+    "ContentType": "binary/octet-stream",
+    "ServerSideEncryption": "aws:kms",
+    "Metadata": {},
+    "SSEKMSKeyId": "arn:aws:kms:us-east-1:<ACCOUNT_ID>:key/574f088b-7c01-4f06-992b-608ac06043d4",
+    "BucketKeyEnabled": true,
+    "ReplicationStatus": "COMPLETED",
+    "ObjectLockMode": "GOVERNANCE",
+    "ObjectLockRetainUntilDate": "2026-11-29T22:08:01.935000+00:00"
+}
